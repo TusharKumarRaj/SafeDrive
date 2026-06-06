@@ -4,7 +4,13 @@ SafeDrive is a mobile driving safety monitor built with Expo and React Native. I
 
 ## Demo Video
 
-- https://x.com/tusharcodesio/status/2062620535654420594?s=20
+
+
+https://github.com/user-attachments/assets/bb02d31f-aa8d-418a-b8cb-8f951ff92f37
+
+
+
+
 
 ## Project Overview
 
